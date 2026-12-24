@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.pyc
+match_report.csv
+dispute_emails.txt
+client_*.csv
+.env
